@@ -1,0 +1,12 @@
+{
+  "status": "PASS_SHARP_EQUALITY_UNIQUE_EIGHT_LAW",
+  "tight_hosts": 72,
+  "positive_independent_squares": 4,
+  "mixed_moments": 70,
+  "rank": 72,
+  "prime": 1000003,
+  "determinant_mod_prime": 782366,
+  "balanced_support": 22,
+  "balanced_denominator": 65536,
+  "proof_sha256": "dda9c5ed165bf027aea13863955c596db0ce1774a3b4e32fb7cf3355215aa208"
+}

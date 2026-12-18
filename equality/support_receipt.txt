@@ -1,0 +1,9 @@
+22 hosts admit no selected flag; 50 admit at least 6 of 420.
+All 15120 root-and-split tests have zero paired score.
+none 22
+000222 8
+000222 022244 16
+000222 022244 222444 1
+022244 11
+022244 222444 7
+222444 7
