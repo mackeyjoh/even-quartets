@@ -1,0 +1,134 @@
+{
+  "0": {
+    "signature": "0x0",
+    "side_mask": 0,
+    "cross_bits": 0,
+    "mass": "1/128"
+  },
+  "567106": {
+    "signature": "0x66f64309e4309bd98",
+    "side_mask": 60,
+    "cross_bits": 0,
+    "mass": "35/65536"
+  },
+  "570006": {
+    "signature": "0x7ff643ade43adbd98",
+    "side_mask": 60,
+    "cross_bits": 34944,
+    "mass": "35/4096"
+  },
+  "634705": {
+    "signature": "0x1e7f66bfbe6b0dbd9f",
+    "side_mask": 60,
+    "cross_bits": 8864,
+    "mass": "315/8192"
+  },
+  "642075": {
+    "signature": "0x1fef66ba9e6ba9bd98",
+    "side_mask": 60,
+    "cross_bits": 34816,
+    "mass": "105/8192"
+  },
+  "642077": {
+    "signature": "0x1fef66b5fe6ba9bd9f",
+    "side_mask": 60,
+    "cross_bits": 43552,
+    "mass": "315/4096"
+  },
+  "642078": {
+    "signature": "0x1fef65759e6ba9bdfe",
+    "side_mask": 60,
+    "cross_bits": 43520,
+    "mass": "315/65536"
+  },
+  "804379": {
+    "signature": "0x2f7f7777df4b8dbdfe",
+    "side_mask": 60,
+    "cross_bits": 41600,
+    "mass": "315/8192"
+  },
+  "828890": {
+    "signature": "0x2f7f6fbbbf777dbfbd",
+    "side_mask": 60,
+    "cross_bits": 27808,
+    "mass": "105/32768"
+  },
+  "839021": {
+    "signature": "0x3c25897a47685b96f0",
+    "side_mask": 134,
+    "cross_bits": 0,
+    "mass": "7/4096"
+  },
+  "842928": {
+    "signature": "0x3c3f8ffa47685f97f0",
+    "side_mask": 134,
+    "cross_bits": 2048,
+    "mass": "105/4096"
+  },
+  "847591": {
+    "signature": "0x3ce7bf7a7f687b9ff1",
+    "side_mask": 134,
+    "cross_bits": 6208,
+    "mass": "105/1024"
+  },
+  "851241": {
+    "signature": "0x3cfdbf7a47687f9ff0",
+    "side_mask": 134,
+    "cross_bits": 6144,
+    "mass": "105/2048"
+  },
+  "858819": {
+    "signature": "0x3d77ebfbf768dfbef3",
+    "side_mask": 134,
+    "cross_bits": 12480,
+    "mass": "105/1024"
+  },
+  "862059": {
+    "signature": "0x3dafed7a7f68fbbff1",
+    "side_mask": 134,
+    "cross_bits": 14400,
+    "mass": "315/2048"
+  },
+  "871725": {
+    "signature": "0x3bcfdef7f76b57deb7",
+    "side_mask": 184,
+    "cross_bits": 50272,
+    "mass": "105/2048"
+  },
+  "872324": {
+    "signature": "0x3bcfbafdb76b57f7b7",
+    "side_mask": 184,
+    "cross_bits": 58464,
+    "mass": "315/8192"
+  },
+  "889275": {
+    "signature": "0x3dda0965bf69a416ef",
+    "side_mask": 130,
+    "cross_bits": 0,
+    "mass": "7/1024"
+  },
+  "889450": {
+    "signature": "0x3dda097fff69a416ff",
+    "side_mask": 130,
+    "cross_bits": 128,
+    "mass": "21/512"
+  },
+  "889768": {
+    "signature": "0x3dda0fffbf69a417ff",
+    "side_mask": 130,
+    "cross_bits": 384,
+    "mass": "105/1024"
+  },
+  "890402": {
+    "signature": "0x3dda3f7dbf69a41fff",
+    "side_mask": 130,
+    "cross_bits": 896,
+    "mass": "35/512"
+  },
+  "893712": {
+    "signature": "0x3dda769a4769a46910",
+    "side_mask": 128,
+    "cross_bits": 0,
+    "mass": "1/16"
+  }
+}

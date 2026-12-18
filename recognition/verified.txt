@@ -1,0 +1,11 @@
+Distinct ordered 8-words 32981
+Balanced template types 22 from 1092 reduced cross matrices
+Anchor assignments 46137344
+Permitted labelled records 579
+Distinct decks 33
+Minimum all-even five-subsets 1
+Five-subset count 1 attained by 18 decks
+Five-subset count 6 attained by 9 decks
+Five-subset count 21 attained by 4 decks
+Five-subset count 56 attained by 1 decks
+Five-subset count 126 attained by 1 decks
